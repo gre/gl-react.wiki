@@ -1,7 +1,7 @@
 Feel free to edit this Wiki to share interesting resources on fragment shaders.
 
 ### GLSL spec
-> great to discover all built-in functions
+> great to discover all built-in functions. Use C-F to search in the PDF.
 
 http://www.khronos.org/registry/gles/specs/2.0/GLSL_ES_Specification_1.0.17.pdf
 
